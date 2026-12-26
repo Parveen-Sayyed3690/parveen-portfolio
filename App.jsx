@@ -133,8 +133,7 @@ function App() {
             <h2>Have an idea?<br/><span className="gradient-text">Let's connect.</span></h2>
             <p>I'm always interested in learning, sharing ideas and connecting with people working around AI and technology.</p>
             <div className="contact-actions">
-              <a className="button button-primary" href="mailto:sayyedparveen3690@gmail.com"><Mail size={17}/> Email me <ArrowUpRight size={16}/></a>
-              <a className="button button-outline" href="https://www.linkedin.com/in/parveen-sayyed-48b418366/" target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn <ArrowUpRight size={16}/></a>
+              <a className="button button-primary" href="mailto:sayyedparveen3690@gmail.com"><Mail size={17}/> Email me <ArrowUpRight size={16}/></a>              <a className="button button-outline" href="https://www.linkedin.com/in/parveen-sayyed-48b418366/" target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn <ArrowUpRight size={16}/></a>
               <a className="button button-outline" href="https://github.com/Parveen-Sayyed3690" target="_blank" rel="noreferrer"><Github size={17}/> GitHub <ArrowUpRight size={16}/></a>
             </div>
             <div className="contact-orb"><Send size={34}/></div>
